@@ -55,6 +55,10 @@
       "destination": "/api/v1/checklist"
     },
     {
+      "source": "/.well-known/ard.json",
+      "destination": "/api/ai-catalog"
+    },
+    {
       "source": "/.well-known/ai-catalog.json",
       "destination": "/api/ai-catalog"
     }
