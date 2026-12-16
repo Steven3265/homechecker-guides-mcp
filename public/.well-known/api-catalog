@@ -1,0 +1,61 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://mcp.homechecker.com.au/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://mcp.homechecker.com.au/",
+          "title": "Homechecker Guides API (REST, endpoints under /v1/, read-only, no authentication)"
+        },
+        {
+          "href": "https://mcp.homechecker.com.au/mcp",
+          "title": "Homechecker Guides MCP server (Streamable HTTP, read-only, no authentication)"
+        }
+      ]
+    },
+    {
+      "anchor": "https://mcp.homechecker.com.au/",
+      "service-desc": [
+        {
+          "href": "https://mcp.homechecker.com.au/openapi.json",
+          "type": "application/json",
+          "title": "OpenAPI 3.1 description"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://homechecker.com.au/ai",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://mcp.homechecker.com.au/health",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://mcp.homechecker.com.au/mcp",
+      "service-desc": [
+        {
+          "href": "https://mcp.homechecker.com.au/mcp/server-card",
+          "type": "application/mcp-server-card+json",
+          "title": "MCP server card"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://homechecker.com.au/ai",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://mcp.homechecker.com.au/health",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
