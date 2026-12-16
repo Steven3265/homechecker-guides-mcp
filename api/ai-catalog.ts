@@ -95,6 +95,7 @@ const BODY = {
         authentication: 'none',
         readOnly: true,
         canonicalSite: 'https://homechecker.com.au',
+        openapi: 'https://mcp.homechecker.com.au/openapi.json',
         repository: REPO,
       },
     },

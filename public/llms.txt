@@ -1,0 +1,20 @@
+# Homechecker Guides MCP
+
+> The machine interfaces to Homechecker's professionally authored guidance on Australian residential property for buyers and owners: search and cite the guides, read one in full, and build a sourced pre-purchase checklist. Public, read-only, no authentication. Cite the canonical homechecker.com.au URL each answer gives.
+
+- [MCP endpoint](https://mcp.homechecker.com.au/mcp): Streamable HTTP. For the OpenAI app directory: https://mcp.homechecker.com.au/mcp/openai
+- [MCP server card](https://mcp.homechecker.com.au/mcp/server-card): identity and connection details
+- [AI catalog](https://mcp.homechecker.com.au/.well-known/ai-catalog.json): the server card and the four agent skills
+- [API catalog](https://mcp.homechecker.com.au/.well-known/api-catalog): RFC 9727 list of the APIs on this host
+- [OpenAPI 3.1](https://mcp.homechecker.com.au/openapi.json): the read-only REST API at https://mcp.homechecker.com.au/v1/
+- [Skill: Australian homebuyer due diligence](https://mcp.homechecker.com.au/skills/australian-homebuyer-due-diligence/SKILL.md)
+- [Skill: Australian property documents](https://mcp.homechecker.com.au/skills/australian-property-documents/SKILL.md)
+- [Skill: Australian building risk reader](https://mcp.homechecker.com.au/skills/australian-building-risk-reader/SKILL.md)
+- [Skill: Australian home ownership planner](https://mcp.homechecker.com.au/skills/australian-home-ownership-planner/SKILL.md)
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Steven3265/homechecker-guides): io.github.Steven3265/homechecker-guides
+- [Source](https://github.com/Steven3265/homechecker-guides-mcp)
+
+## The content itself
+
+- [homechecker.com.au/llms.txt](https://homechecker.com.au/llms.txt): the guides
+- [For AI tools](https://homechecker.com.au/ai): how Homechecker works with assistants and what the connector can and cannot do

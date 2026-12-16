@@ -62,5 +62,54 @@
       "source": "/.well-known/ai-catalog.json",
       "destination": "/api/ai-catalog"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/.well-known/mcp/server-card.json",
+      "destination": "/mcp/server-card",
+      "permanent": true
+    },
+    {
+      "source": "/.well-known/mcp/server-card",
+      "destination": "/mcp/server-card",
+      "permanent": true
+    },
+    {
+      "source": "/.well-known/mcp",
+      "destination": "/mcp/server-card",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/api-catalog",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\""
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        },
+        {
+          "key": "Link",
+          "value": "<https://mcp.homechecker.com.au/.well-known/api-catalog>; rel=\"api-catalog\", <https://mcp.homechecker.com.au/openapi.json>; rel=\"service-desc\"; type=\"application/json\", <https://homechecker.com.au/ai>; rel=\"service-doc\"; type=\"text/html\", <https://mcp.homechecker.com.au/.well-known/ard.json>; rel=\"ard\"; type=\"application/json\""
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://mcp.homechecker.com.au/.well-known/api-catalog>; rel=\"api-catalog\", <https://mcp.homechecker.com.au/openapi.json>; rel=\"service-desc\"; type=\"application/json\", <https://homechecker.com.au/ai>; rel=\"service-doc\"; type=\"text/html\", <https://mcp.homechecker.com.au/.well-known/ard.json>; rel=\"ard\"; type=\"application/json\""
+        }
+      ]
+    }
   ]
 }
